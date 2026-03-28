@@ -1,0 +1,224 @@
+/* Oceanic Sentinel - NASA-Grade Climate Platform Styles */
+
+:root {
+    --primary-dark: #0B1622;
+    --secondary-dark: #0D1F2D;
+    --accent-cyan: #05BFDB;
+    --accent-teal: #088395;
+    --accent-navy: #0A4D68;
+    --text-light: #E5E7EB;
+    --text-muted: #9CA3AF;
+    --border-subtle: rgba(8, 131, 149, 0.2);
+}
+
+/* Global overrides */
+body {
+    background-color: var(--primary-dark);
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    color: var(--text-light);
+}
+
+/* Card styling */
+.q-card {
+    background: var(--secondary-dark);
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Glass morphism effect */
+.glass-card {
+    background: rgba(13, 31, 45, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border-subtle);
+}
+
+/* Button styling */
+.q-btn {
+    text-transform: none;
+    letter-spacing: 0.5px;
+}
+
+.q-btn--flat {
+    background: rgba(8, 131, 149, 0.1);
+}
+
+.q-btn--flat:hover {
+    background: rgba(8, 131, 149, 0.2);
+}
+
+/* Input fields */
+.q-field__control {
+    background: rgba(11, 22, 34, 0.8);
+    border-radius: 4px;
+}
+
+.q-field--outlined .q-field__control:before {
+    border-color: var(--border-subtle);
+}
+
+.q-field--outlined .q-field__control:hover:before {
+    border-color: var(--accent-teal);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--primary-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--accent-teal);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-cyan);
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    color: var(--accent-cyan);
+}
+
+/* Plotly chart containers */
+.plotly {
+    border-radius: 4px;
+}
+
+/* Scientific monospace */
+.font-mono {
+    font-family: 'Courier New', 'Courier', monospace;
+}
+
+/* Status indicators */
+.status-active {
+    color: #10B981;
+}
+
+.status-warning {
+    color: #F59E0B;
+}
+
+.status-critical {
+    color: #EF4444;
+}
+
+/* Animation */
+@keyframes pulse-glow {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Research console grid */
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Data table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: rgba(8, 131, 149, 0.1);
+    border-bottom: 2px solid var(--accent-teal);
+}
+
+th {
+    padding: 12px;
+    text-align: left;
+    font-weight: 500;
+    color: var(--accent-cyan);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border-subtle);
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+tr:hover {
+    background: rgba(8, 131, 149, 0.05);
+}
+
+/* Loading spinner */
+.loading-spinner {
+    border: 3px solid rgba(8, 131, 149, 0.2);
+    border-top: 3px solid var(--accent-cyan);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Tooltip styling */
+.tooltip {
+    background: rgba(13, 31, 45, 0.95);
+    border: 1px solid var(--accent-teal);
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 0.75rem;
+    color: var(--text-light);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Badge styling */
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-high {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10B981;
+    border: 1px solid #10B981;
+}
+
+.badge-moderate {
+    background: rgba(245, 158, 11, 0.2);
+    color: #F59E0B;
+    border: 1px solid #F59E0B;
+}
+
+.badge-low {
+    background: rgba(156, 163, 175, 0.2);
+    color: #9CA3AF;
+    border: 1px solid #9CA3AF;
+}
+
+.badge-critical {
+    background: rgba(239, 68, 68, 0.2);
+    color: #EF4444;
+    border: 1px solid #EF4444;
+}
